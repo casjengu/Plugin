@@ -3802,6 +3802,19 @@
                                     <option value="newReleases">New Seasons &amp; Episodes</option>
                                 </select>
                             </div>
+                            <div class="inputContainer">
+                                <label class="inputLabel inputLabelUnfocused" for="DefaultMediaBarSortOrder">Media Bar Sort Order</label>
+                                <select id="DefaultMediaBarSortOrder" is="emby-select">
+                                    <option value="">Not set (user decides)</option>
+                                    <option value="default">Source Default</option>
+                                    <option value="random">Random</option>
+                                    <option value="dateAddedDesc">Date Added (Newest First)</option>
+                                    <option value="dateAddedAsc">Date Added (Oldest First)</option>
+                                    <option value="releaseDateDesc">Release Date (Newest First)</option>
+                                    <option value="releaseDateAsc">Release Date (Oldest First)</option>
+                                </select>
+                                <div class="fieldDescription">The order media bar slides play in.</div>
+                            </div>
                             <div id="DefaultLibraryPickerSection">
                                 <div class="inputContainer">
                                     <label class="inputLabel inputLabelUnfocused">Default Libraries</label>
@@ -4452,6 +4465,15 @@
                                 </select>
                             </div>
                             <div class="inputContainer">
+                                <label class="inputLabel inputLabelUnfocused" for="DefaultLibraryOriginalTitleMode">Original Titles in Libraries</label>
+                                <select id="DefaultLibraryOriginalTitleMode" is="emby-select">
+                                    <option value="">Not set (user decides)</option>
+                                    <option value="off">Off</option>
+                                    <option value="replace">Show Original Title</option>
+                                    <option value="parentheses">Show in Parentheses</option>
+                                </select>
+                            </div>
+                            <div class="inputContainer">
                                 <label class="inputLabel inputLabelUnfocused" for="DefaultUseDetailedSubHeadings">Use Detailed Subheadings</label>
                                 <select id="DefaultUseDetailedSubHeadings" is="emby-select">
                                     <option value="">Not set (user decides)</option>
@@ -4650,6 +4672,25 @@
                                 <div class="fieldDescription">Check which action buttons to show on detail pages and use the arrows to set their order.</div>
                                 <div id="DefaultDetailButtonsList" style="max-height:260px;overflow-y:auto;border:1px solid rgba(255,255,255,0.1);border-radius:4px;padding:6px;margin-top:6px;"></div>
                             </div>
+                            <div class="inputContainer">
+                                <label class="inputLabel inputLabelUnfocused" for="DefaultDetailButtonsMaxVisible">Action Buttons on Screen</label>
+                                <select id="DefaultDetailButtonsMaxVisible" is="emby-select">
+                                    <option value="">Not set (user decides)</option>
+                                    <option value="0">Auto (Theme Default)</option>
+                                    <option value="1">1 (Play only)</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                    <option value="6">6</option>
+                                    <option value="7">7</option>
+                                    <option value="8">8</option>
+                                    <option value="9">9</option>
+                                    <option value="10">10</option>
+                                    <option value="-1">All (Horizontal Scroll)</option>
+                                </select>
+                                <div class="fieldDescription">How many action buttons show before the rest fold into More. Stage shows at most 5, and Quick Look and Frost at most 6.</div>
+                            </div>
                             <h4 style="margin: 1.5em 0 0.5em; font-size: 0.95em; color: #00a4dc;">Metadata Row</h4>
                             <div class="inputContainer">
                                 <label class="inputLabel inputLabelUnfocused">Default Metadata Row &amp; Order</label>
@@ -4681,6 +4722,26 @@
                                 </select>
                             </div>
                             <div class="inputContainer">
+                                <label class="inputLabel inputLabelUnfocused" for="DefaultDetailShowFullDate">Show Full Date</label>
+                                <select id="DefaultDetailShowFullDate" is="emby-select">
+                                    <option value="">Not set (user decides)</option>
+                                    <option value="true">Yes</option>
+                                    <option value="false">No</option>
+                                </select>
+                                <div class="fieldDescription">Show the full release or air date instead of only the year.</div>
+                            </div>
+                            <div class="inputContainer">
+                                <label class="inputLabel inputLabelUnfocused" for="DefaultDetailOriginalTitleMode">Show Original Title</label>
+                                <select id="DefaultDetailOriginalTitleMode" is="emby-select">
+                                    <option value="">Not set (user decides)</option>
+                                    <option value="off">Off</option>
+                                    <option value="replace">Show Original Title</option>
+                                    <option value="subtitle">Show as Sub-Title</option>
+                                    <option value="parentheses">Show in Parentheses</option>
+                                </select>
+                                <div class="fieldDescription">Shows the original title on detail pages when it differs from the localized one.</div>
+                            </div>
+                            <div class="inputContainer">
                                 <label class="inputLabel inputLabelUnfocused" for="DefaultDetailTrailersExternal">Open Trailers Externally</label>
                                 <select id="DefaultDetailTrailersExternal" is="emby-select">
                                     <option value="">Not set (user decides)</option>
@@ -4692,6 +4753,47 @@
                             <div class="inputContainer">
                                 <label class="inputLabel inputLabelUnfocused" for="DefaultHideDetailsMediaDescription">Hide Description</label>
                                 <select id="DefaultHideDetailsMediaDescription" is="emby-select">
+                                    <option value="">Not set (user decides)</option>
+                                    <option value="true">Yes</option>
+                                    <option value="false">No</option>
+                                </select>
+                                <div class="fieldDescription">The single switch older apps read. Newer apps use the switches below, and fall back to this one for movies and episodes.</div>
+                            </div>
+                            <div class="inputContainer">
+                                <label class="inputLabel inputLabelUnfocused" for="DefaultHideDetailsMediaDescriptionMovie">Hide Description on Movies</label>
+                                <select id="DefaultHideDetailsMediaDescriptionMovie" is="emby-select">
+                                    <option value="">Not set (user decides)</option>
+                                    <option value="true">Yes</option>
+                                    <option value="false">No</option>
+                                </select>
+                            </div>
+                            <div class="inputContainer">
+                                <label class="inputLabel inputLabelUnfocused" for="DefaultHideDetailsMediaDescriptionShow">Hide Description on Shows</label>
+                                <select id="DefaultHideDetailsMediaDescriptionShow" is="emby-select">
+                                    <option value="">Not set (user decides)</option>
+                                    <option value="true">Yes</option>
+                                    <option value="false">No</option>
+                                </select>
+                            </div>
+                            <div class="inputContainer">
+                                <label class="inputLabel inputLabelUnfocused" for="DefaultHideDetailsMediaDescriptionSeason">Hide Description on Seasons</label>
+                                <select id="DefaultHideDetailsMediaDescriptionSeason" is="emby-select">
+                                    <option value="">Not set (user decides)</option>
+                                    <option value="true">Yes</option>
+                                    <option value="false">No</option>
+                                </select>
+                            </div>
+                            <div class="inputContainer">
+                                <label class="inputLabel inputLabelUnfocused" for="DefaultHideDetailsMediaDescriptionEpisode">Hide Description on Episodes</label>
+                                <select id="DefaultHideDetailsMediaDescriptionEpisode" is="emby-select">
+                                    <option value="">Not set (user decides)</option>
+                                    <option value="true">Yes</option>
+                                    <option value="false">No</option>
+                                </select>
+                            </div>
+                            <div class="inputContainer">
+                                <label class="inputLabel inputLabelUnfocused" for="DefaultHideDetailsMediaDescriptionBoxSet">Hide Description on Collections</label>
+                                <select id="DefaultHideDetailsMediaDescriptionBoxSet" is="emby-select">
                                     <option value="">Not set (user decides)</option>
                                     <option value="true">Yes</option>
                                     <option value="false">No</option>

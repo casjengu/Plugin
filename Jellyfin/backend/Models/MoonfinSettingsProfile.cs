@@ -254,6 +254,9 @@ public class MoonfinSettingsProfile
     [JsonPropertyName("mediaBarSourceType")]
     public string? MediaBarSourceType { get; set; }
 
+    [JsonPropertyName("mediaBarSortOrder")]
+    public string? MediaBarSortOrder { get; set; }
+
     [JsonPropertyName("mediaBarNewReleaseBanner")]
     public bool? MediaBarNewReleaseBanner { get; set; }
 
@@ -492,6 +495,27 @@ public class MoonfinSettingsProfile
 
     [JsonPropertyName("hideDetailsMediaDescription")]
     public bool? HideDetailsMediaDescription { get; set; }
+
+    [JsonPropertyName("hideDetailsMediaDescriptionMovie")]
+    public bool? HideDetailsMediaDescriptionMovie { get; set; }
+
+    [JsonPropertyName("hideDetailsMediaDescriptionShow")]
+    public bool? HideDetailsMediaDescriptionShow { get; set; }
+
+    [JsonPropertyName("hideDetailsMediaDescriptionSeason")]
+    public bool? HideDetailsMediaDescriptionSeason { get; set; }
+
+    [JsonPropertyName("hideDetailsMediaDescriptionEpisode")]
+    public bool? HideDetailsMediaDescriptionEpisode { get; set; }
+
+    [JsonPropertyName("hideDetailsMediaDescriptionBoxSet")]
+    public bool? HideDetailsMediaDescriptionBoxSet { get; set; }
+
+    [JsonPropertyName("detailShowFullDate")]
+    public bool? DetailShowFullDate { get; set; }
+
+    [JsonPropertyName("detailOriginalTitleMode")]
+    public string? DetailOriginalTitleMode { get; set; }
 
     [JsonPropertyName("detailUseSeriesThumbnails")]
     public bool? DetailUseSeriesThumbnails { get; set; }
@@ -1076,6 +1100,9 @@ public class MoonfinSettingsProfile
     [JsonPropertyName("libraryCardTitles")]
     public bool? LibraryCardTitles { get; set; }
 
+    [JsonPropertyName("libraryOriginalTitleMode")]
+    public string? LibraryOriginalTitleMode { get; set; }
+
     [JsonPropertyName("hideBackdropsInLibraries")]
     public bool? HideBackdropsInLibraries { get; set; }
 
@@ -1144,6 +1171,9 @@ public class MoonfinSettingsProfile
 
     [JsonPropertyName("personalRatingStyle")]
     public string? PersonalRatingStyle { get; set; }
+
+    [JsonPropertyName("personalRatingIntervals")]
+    public int? PersonalRatingIntervals { get; set; }
 
     [JsonPropertyName("epgMobileView")]
     public string? EpgMobileView { get; set; }
